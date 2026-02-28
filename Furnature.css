@@ -821,7 +821,7 @@ header {
         }
 
         @media (max-width: 480px) {
-            header { padding: 10px 20px; }
+            header { padding: 10px 3%; }
             .footer-container { text-align: center; justify-content: center; }
             .footer-column h3 { display: block; width: fit-content; margin: 0 auto 20px; }
             section { padding: 120px 5% 40px; }
